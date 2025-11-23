@@ -1,0 +1,24 @@
+# --- Bootstrap ---
+pip>=24.2
+setuptools>=71.0.0
+wheel>=0.44.0
+# --- Streamlit app core ---
+streamlit>=1.36.0
+python-dotenv>=1.0.1
+# --- LangChain (0.3.x line; matches your import paths) ---
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-chroma
+langchain-huggingface
+langchain-groq
+# --- Vector DB ---
+chromadb==0.4.24
+# --- Embeddings stack (macOS Intel) ---
+numpy==1.26.4
+torch==2.2.2
+sentence-transformers==2.7.0
+transformers==4.44.2
+# --- PDF handling ---
+pypdf>=4.2.0
